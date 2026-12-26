@@ -18,13 +18,13 @@ DSH 桌面版：打开 **插件 → 添加插件**，在「包名或地址」填
 
 | 未加插件 | 加上背景图（6px 模糊） |
 | --- | --- |
-| ![](docs/01-before.png) | ![](docs/03-with-background.png) |
+| ![](docs/01-before-chat.png) | ![](docs/03-with-background-chat.png) |
 
 | 设置 → 背景 | 可自定义项 |
 | --- | --- |
 | ![](docs/04-settings.png) | ![](docs/05-customizable.png) |
 
-加插件但还没选壁纸的示例：[docs/02-plugin-only.png](docs/02-plugin-only.png)。
+加插件但还没选壁纸的示例：[docs/02-plugin-only-chat.png](docs/02-plugin-only-chat.png)。
 
 示例参数：遮罩 15%、背景图模糊 6px、玻璃模糊 18px、玻璃浓度 42%、圆角 16px、自动文字色、文字描边 40%。
 
