@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Background & Glass",
+    "description": "Use a local image as the interface background with per-area glass controls for the sidebar, conversation area, composer, dialogs, sent messages, menus and buttons. Text in the clear conversation area, right sidebar and the bottom-left account label can automatically choose light or dark based on the image brightness. The right sidebar follows that tone for all text, including syntax-highlighted code and nested cards, and its cards/labels switch to the opposite dark or light glass tint; the left sidebar keeps the theme's light glass and dark text. Presented file cards also turn into glass under the sent-message scope. A semi-transparent black/white text outline can be enabled while a background image is active; it applies only to the assistant's replies in the conversation area and to text in the left and right sidebars. Components with their own backgrounds such as code chips, tabs, buttons and cards stay on the theme's text color. Inline code chips and right-sidebar start-page entry cards are glass too."
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "name": "dsh-custom-background",
+  "version": "0.9.7",
+  "author": "m0n6767",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/m0n6767/dsh-custom-background.git"
+  },
+  "homepage": "https://github.com/m0n6767/dsh-custom-background#readme",
+  "bugs": {
+    "url": "https://github.com/m0n6767/dsh-custom-background/issues"
+  },
+  "description": "用本地图片做 DeepSeek Harness 界面背景，可按区域选择毛玻璃；没有毛玻璃的对话区、右侧栏和左下角账号文字会自动根据背景图明暗选浅色或深色字，也可手动指定。右侧栏整块文字（包括代码高亮和嵌套卡片里的字）统一跟随这个字色，里面的卡片/标签底板反向变成深/浅玻璃；左侧栏保持主题的浅色玻璃和深色字。present 交付文件卡片也跟随“发出的消息”范围套毛玻璃；新增半透明黑白文字描边，只作用于对话区里助手的回复、左侧栏文字和右侧栏文字，背景图开启时生效。代码块、标签页、按钮、卡片等自带底色的组件自动保持主题色；内联代码标签和右侧栏开始页的文件/终端入口卡片也做成毛玻璃。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "background",
+    "wallpaper",
+    "glass",
+    "glassmorphism",
+    "frosted-glass"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-settings-general",
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "license": "MIT"
+}

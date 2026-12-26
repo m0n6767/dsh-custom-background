@@ -1,0 +1,5 @@
+# 把插件注册进 profile 的 Loader。宿主半侧只是一个空入口，
+# 真正的界面逻辑在 client.js 的浏览器半侧。
+- insert:
+    - id: custom-background
+      name: dsh-custom-background
